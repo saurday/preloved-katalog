@@ -1,0 +1,1231 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Preloved — Katalog Thrift Fashion Wanita</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #fbfaf7;
+        --surface: #ffffff;
+        --ink: #1a1816;
+        --muted: #6b665f;
+        --line: #ece8e1;
+        --accent: #2f4a3a;
+        --accent-soft: #e8efe9;
+        --blush: #f5e9e1;
+        --photo: #f3f0eb;
+        --font-head: "Fraunces", Georgia, "Times New Roman", serif;
+        --font-body:
+          "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial,
+          sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--font-body);
+        line-height: 1.5;
+      }
+      img {
+        max-width: 100%;
+      }
+      a {
+        color: inherit;
+      }
+      :focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 2px;
+      }
+      .wrap {
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 40px;
+      }
+
+      /* Pengumuman + header */
+      .announce {
+        background: var(--accent);
+        color: #fff;
+        text-align: center;
+        font-size: 0.85rem;
+        padding: 8px 16px;
+      }
+      .site-header {
+        background: var(--bg);
+        border-bottom: 1px solid var(--line);
+      }
+      .site-header .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 72px;
+        gap: 16px;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        font-family: var(--font-head);
+        font-size: 1.6rem;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+      }
+      .logo svg {
+        width: 36px;
+        height: 36px;
+        flex: none;
+      }
+      nav.menu {
+        display: flex;
+        gap: 28px;
+      }
+      nav.menu a {
+        text-decoration: none;
+        color: var(--muted);
+        font-weight: 500;
+        font-size: 0.95rem;
+      }
+      nav.menu a:hover {
+        color: var(--ink);
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        text-decoration: none;
+        font: inherit;
+        font-weight: 700;
+        font-size: 0.9rem;
+        padding: 10px 20px;
+        border-radius: 999px;
+        border: 1.5px solid var(--accent);
+        background: var(--accent);
+        color: #fff;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+      .btn:hover {
+        filter: brightness(1.12);
+      }
+      .btn.ghost {
+        background: transparent;
+        color: var(--accent);
+      }
+      .btn.ghost:hover {
+        background: var(--accent-soft);
+        filter: none;
+      }
+
+      /* Banner */
+      .hero {
+        margin-top: 32px;
+        background: var(--blush);
+        border-radius: 28px;
+        padding: 56px;
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 48px;
+        align-items: center;
+        overflow: hidden;
+      }
+      .eyebrow {
+        display: inline-block;
+        background: var(--surface);
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        margin-bottom: 20px;
+      }
+      .hero h1 {
+        font-family: var(--font-head);
+        font-weight: 600;
+        font-size: 3.4rem;
+        line-height: 1.08;
+        letter-spacing: -0.02em;
+        margin: 0 0 16px;
+      }
+      .hero p.sub {
+        color: var(--muted);
+        font-size: 1.1rem;
+        max-width: 480px;
+        margin: 0 0 28px;
+      }
+      .hero .actions {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .hero .btn {
+        padding: 13px 26px;
+        font-size: 1rem;
+      }
+      .collage {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 16px;
+        height: 380px;
+        position: relative;
+      }
+      .collage .c {
+        border-radius: 20px;
+        overflow: hidden;
+        background: var(--photo);
+      }
+      .collage .c:first-child {
+        grid-row: span 2;
+      }
+      .collage img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      .float {
+        position: absolute;
+        left: -16px;
+        bottom: 24px;
+        background: var(--surface);
+        border-radius: 14px;
+        padding: 10px 16px;
+        box-shadow: 0 8px 24px rgba(26, 24, 22, 0.15);
+        font-size: 0.85rem;
+      }
+      .float b {
+        display: block;
+        font-family: var(--font-head);
+        font-size: 1.15rem;
+      }
+
+      /* Keunggulan */
+      .cara {
+        padding: 40px 0 16px;
+      }
+      .cara h2 {
+        font-family: var(--font-head);
+        font-weight: 600;
+        font-size: 2rem;
+        margin: 0 0 20px;
+        letter-spacing: -0.01em;
+      }
+      .cara .note {
+        margin: 20px 0 0;
+        padding: 12px 16px;
+        background: var(--accent-soft);
+        border-radius: 12px;
+        font-size: 0.9rem;
+        color: var(--accent);
+      }
+      .usp {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+      }
+      .usp div {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+      }
+      .usp .ic {
+        flex: none;
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        background: var(--accent-soft);
+        color: var(--accent);
+        display: grid;
+        place-items: center;
+        font-weight: 700;
+      }
+      .usp h3 {
+        font-size: 1rem;
+        margin: 0 0 2px;
+      }
+      .usp p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      /* Koleksi */
+      .head-row {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 16px;
+      }
+      .head-row h2 {
+        font-family: var(--font-head);
+        font-weight: 600;
+        font-size: 2rem;
+        margin: 0;
+        letter-spacing: -0.01em;
+      }
+      .count {
+        font-weight: 700;
+        color: var(--muted);
+        margin: 0;
+      }
+      .toolbar {
+        background: var(--bg);
+        padding: 8px 0 20px;
+      }
+      .toolbar label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+      }
+      .toolbar input {
+        width: 100%;
+        padding: 14px 20px;
+        border: 1.5px solid var(--line);
+        border-radius: 999px;
+        font: inherit;
+        background: var(--surface);
+        color: var(--ink);
+      }
+      .layout {
+        display: grid;
+        grid-template-columns: 220px 1fr;
+        gap: 40px;
+        padding-bottom: 72px;
+      }
+      aside.filters {
+        align-self: start;
+        position: sticky;
+        top: 16px;
+      }
+      .fgroup {
+        margin-bottom: 28px;
+      }
+      .fgroup h3 {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--muted);
+        margin: 0 0 10px;
+      }
+      .chips {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+      .chip {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        text-align: left;
+        padding: 9px 12px;
+        border: 1px solid transparent;
+        border-radius: 10px;
+        background: transparent;
+        color: var(--ink);
+        font: inherit;
+        font-size: 0.95rem;
+        cursor: pointer;
+      }
+      .chip:hover {
+        background: var(--accent-soft);
+      }
+      .chip[aria-pressed="true"] {
+        background: var(--accent);
+        color: #fff;
+      }
+      .chip .n {
+        opacity: 0.7;
+      }
+      .check {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        cursor: pointer;
+        font-size: 0.95rem;
+      }
+      .check input {
+        width: 18px;
+        height: 18px;
+        margin-top: 3px;
+        flex: none;
+        accent-color: var(--accent);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 28px 20px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+      .photo {
+        position: relative;
+        aspect-ratio: 4/5;
+        background: var(--photo);
+        border-radius: 16px;
+        overflow: hidden;
+      }
+      .photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      .sold .photo img {
+        filter: grayscale(1);
+        opacity: 0.6;
+      }
+      .hang {
+        position: absolute;
+        left: 10px;
+        bottom: 10px;
+        background: var(--surface);
+        padding: 5px 12px 5px 22px;
+        border-radius: 999px;
+        box-shadow: 0 4px 14px rgba(26, 24, 22, 0.18);
+        display: flex;
+        align-items: baseline;
+        gap: 8px;
+      }
+      .hang::before {
+        content: "";
+        position: absolute;
+        left: 9px;
+        top: 50%;
+        width: 6px;
+        height: 6px;
+        margin-top: -3px;
+        border-radius: 50%;
+        background: var(--line);
+        box-shadow: inset 0 0 0 1px #cfc8bd;
+      }
+      .hang b {
+        font-size: 0.95rem;
+      }
+      .hang s {
+        font-size: 0.72rem;
+        color: var(--muted);
+      }
+      .badge {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        padding: 3px 10px;
+        border-radius: 999px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        background: var(--surface);
+        color: var(--ink);
+      }
+      .badge.sold-b {
+        background: var(--ink);
+        color: #fff;
+      }
+      .info {
+        padding: 12px 2px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        flex: 1;
+      }
+      .info h3 {
+        margin: 0;
+        font-size: 0.95rem;
+        font-weight: 500;
+      }
+      .info .btn {
+        margin-top: auto;
+        width: 100%;
+        padding: 8px 12px;
+        font-size: 0.82rem;
+        border-radius: 10px;
+      }
+      .skel .ph {
+        aspect-ratio: 4/5;
+        border-radius: 16px;
+      }
+      .skel .ln {
+        height: 12px;
+        margin: 12px 2px 0;
+        border-radius: 6px;
+      }
+      .shim {
+        background: linear-gradient(
+          90deg,
+          #efebe4 25%,
+          #f8f5f0 50%,
+          #efebe4 75%
+        );
+        background-size: 200% 100%;
+        animation: shim 1.4s infinite linear;
+      }
+      @keyframes shim {
+        to {
+          background-position: -200% 0;
+        }
+      }
+      .state {
+        text-align: center;
+        padding: 72px 16px;
+        background: var(--surface);
+        border: 1px dashed var(--line);
+        border-radius: 20px;
+      }
+      .state h2 {
+        font-family: var(--font-head);
+        font-weight: 600;
+        font-size: 1.6rem;
+        margin: 0 0 8px;
+      }
+      .state p {
+        color: var(--muted);
+        margin: 0 0 20px;
+      }
+      .state .btn {
+        padding: 11px 26px;
+      }
+
+      /* Footer */
+      footer {
+        background: var(--ink);
+        color: #e9e5de;
+        margin-top: 24px;
+        padding: 56px 0 24px;
+      }
+      .foot {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 40px;
+      }
+      footer .logo {
+        color: #fff;
+        margin-bottom: 12px;
+      }
+      footer p {
+        color: #b9b3a9;
+        margin: 0;
+        max-width: 320px;
+        font-size: 0.92rem;
+      }
+      footer h2 {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: #b9b3a9;
+        margin: 0 0 12px;
+      }
+      footer ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        gap: 8px;
+        font-size: 0.95rem;
+      }
+      footer a {
+        text-decoration: none;
+      }
+      footer a:hover {
+        text-decoration: underline;
+      }
+      .copy {
+        border-top: 1px solid #3a3733;
+        margin-top: 40px;
+        padding-top: 20px;
+        font-size: 0.82rem;
+        color: #b9b3a9;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .shim {
+          animation: none;
+        }
+        * {
+          transition: none !important;
+        }
+      }
+      @media (max-width: 1023px) {
+        .grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .wrap {
+          padding: 0 24px;
+        }
+        .hero {
+          padding: 40px;
+        }
+        .hero h1 {
+          font-size: 2.6rem;
+        }
+      }
+      @media (max-width: 899px) {
+        .hero {
+          grid-template-columns: 1fr;
+        }
+        .collage {
+          height: 300px;
+        }
+        .float {
+          left: 12px;
+        }
+        .usp {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 20px;
+        }
+        .layout {
+          grid-template-columns: 1fr;
+          gap: 12px;
+        }
+        aside.filters {
+          position: static;
+          display: flex;
+          flex-wrap: nowrap;
+          gap: 20px;
+          overflow-x: auto;
+          padding-bottom: 8px;
+        }
+        .fgroup {
+          margin: 0;
+          flex: 0 0 auto;
+        }
+        .chips {
+          flex-direction: row;
+        }
+        .chip {
+          white-space: nowrap;
+          border-radius: 999px;
+          border-color: var(--line);
+        }
+        .check {
+          white-space: nowrap;
+          align-items: center;
+          height: 100%;
+        }
+        .foot {
+          grid-template-columns: 1fr 1fr;
+        }
+        .foot > div:first-child {
+          grid-column: span 2;
+        }
+      }
+      @media (max-width: 599px) {
+        .grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 20px 12px;
+        }
+        .wrap {
+          padding: 0 16px;
+        }
+        nav.menu {
+          display: none;
+        }
+        .usp {
+          grid-template-columns: 1fr;
+        }
+        .hero {
+          padding: 28px 20px;
+          border-radius: 20px;
+        }
+        .hero h1 {
+          font-size: 2rem;
+        }
+        .toolbar {
+          position: sticky;
+          top: 0;
+          z-index: 10;
+          border-bottom: 1px solid var(--line);
+          padding: 10px 0;
+        }
+        .hang s {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+    <script>
+      const NOMOR_WA = "62881080056345";
+      const NAMA_TOKO = "Preloved";
+      const KURS = 16000;
+      const FAKTOR_PRELOVED = 0.25;
+      const KATEGORI = [
+        { slug: "tops", label: "Atasan" },
+        { slug: "womens-dresses", label: "Dress" },
+        { slug: "womens-bags", label: "Tas" },
+        { slug: "womens-shoes", label: "Sepatu" },
+      ];
+      const BUDGET = [
+        { id: "all", label: "Semua harga", ok: () => true },
+        { id: "low", label: "Di bawah Rp100rb", ok: (p) => p < 100000 },
+        {
+          id: "mid",
+          label: "Rp100rb–250rb",
+          ok: (p) => p >= 100000 && p <= 250000,
+        },
+        { id: "high", label: "Di atas Rp250rb", ok: (p) => p > 250000 },
+      ];
+      /* ================================================================== */
+
+      const { useState, useEffect } = React;
+      const h = React.createElement;
+
+      const rupiah = (n) => "Rp" + n.toLocaleString("id-ID");
+      const bulatRibu = (n) => Math.round(n / 1000) * 1000;
+
+      function olahProduk(p) {
+        const baru = bulatRibu(p.price * KURS);
+        const preloved = bulatRibu(p.price * KURS * FAKTOR_PRELOVED);
+
+        const terjual =
+          p.stock === 0 || p.availabilityStatus === "Out of Stock";
+        return {
+          id: p.id,
+          nama: p.title,
+          foto: p.thumbnail,
+          kategori: p.category,
+          baru,
+          preloved,
+          stok: terjual ? 0 : p.stock,
+          terjual,
+        };
+      }
+
+      function linkWA(p) {
+        const teks = p.terjual
+          ? `Halo admin ${NAMA_TOKO}, "${p.nama}" sudah terjual. Boleh dicarikan yang mirip?`
+          : `Halo admin ${NAMA_TOKO}, saya mau pesan "${p.nama}" (${rupiah(p.preloved)}). Apakah masih ada?`;
+        return `https://wa.me/${NOMOR_WA}?text=${encodeURIComponent(teks)}`;
+      }
+      const linkWAUmum = () =>
+        `https://wa.me/${NOMOR_WA}?text=${encodeURIComponent(`Halo admin ${NAMA_TOKO}, saya mau tanya soal koleksi thrift`)}`;
+
+      /* ---------- Bagian halaman ---------- */
+      function Logo() {
+        return h(
+          "a",
+          {
+            className: "logo",
+            href: "#atas",
+            "aria-label": NAMA_TOKO + " — beranda",
+          },
+          h(
+            "svg",
+            { viewBox: "0 0 36 36", "aria-hidden": "true" },
+            h("rect", { width: 36, height: 36, rx: 10, fill: "#2F4A3A" }),
+            h("path", {
+              d: "M18 10.5a2.3 2.3 0 1 1 2.3 2.3c-1.4.5-2.3 1.2-2.3 2.6v1.1M7.5 26 18 16.5 28.5 26z",
+              fill: "none",
+              stroke: "#fff",
+              strokeWidth: 2,
+              strokeLinecap: "round",
+              strokeLinejoin: "round",
+            }),
+          ),
+          NAMA_TOKO,
+        );
+      }
+
+      function Header() {
+        return h(
+          "header",
+          { className: "site-header", id: "atas" },
+          h(
+            "div",
+            { className: "wrap" },
+            h(Logo),
+            h(
+              "nav",
+              { className: "menu", "aria-label": "Menu utama" },
+              h("a", { href: "#koleksi" }, "Koleksi"),
+              h("a", { href: "#cara" }, "Cara order"),
+              h("a", { href: "#kontak" }, "Kontak"),
+            ),
+            h(
+              "a",
+              {
+                className: "btn",
+                href: linkWAUmum(),
+                target: "_blank",
+                rel: "noopener",
+              },
+              "Chat WhatsApp",
+            ),
+          ),
+        );
+      }
+
+      function Banner({ semua, siap }) {
+        const foto = KATEGORI.map((k) =>
+          semua.find((p) => p.kategori === k.slug),
+        )
+          .filter(Boolean)
+          .slice(0, 3);
+        const tersedia = semua.filter((p) => !p.terjual);
+        const termurah = tersedia.length
+          ? Math.min(...tersedia.map((p) => p.preloved))
+          : 0;
+        const kotak = [0, 1, 2].map((i) =>
+          h(
+            "div",
+            { className: "c" + (foto[i] ? "" : " shim"), key: i },
+            foto[i]
+              ? h("img", {
+                  src: foto[i].foto,
+                  alt: foto[i].nama,
+                  width: 400,
+                  height: 400,
+                })
+              : null,
+          ),
+        );
+        return h(
+          "section",
+          { className: "hero", "aria-label": "Banner" },
+          h(
+            "div",
+            null,
+            h("span", { className: "eyebrow" }, "THRIFT FASHION WANITA"),
+            h("h1", null, "One piece. One owner. Grab it before it's gone."),
+            h(
+              "p",
+              { className: "sub" },
+              "Thrift pilihan buat gayamu. Cari sesuai jenis dan budget. Buruan order!",
+            ),
+            h(
+              "div",
+              { className: "actions" },
+              h("a", { className: "btn", href: "#koleksi" }, "Lihat koleksi"),
+              h("a", { className: "btn ghost", href: "#cara" }, "Cara order"),
+            ),
+          ),
+          h(
+            "div",
+            { className: "collage" },
+            kotak,
+            siap && termurah
+              ? h(
+                  "div",
+                  { className: "float" },
+                  "Mulai dari",
+                  h("b", null, rupiah(termurah)),
+                )
+              : null,
+          ),
+        );
+      }
+
+      function Keunggulan() {
+        const data = [
+          [
+            "1",
+            "Pilih barang",
+            "Cari barang yang kamu suka lewat pencarian dan filter.",
+          ],
+          [
+            "2",
+            "Chat WhatsApp",
+            "Klik tombol di barangnya, chat langsung terisi. Admin akan cek stoknya.",
+          ],
+          [
+            "3",
+            "Bayar via WhatsApp",
+            "Pembayaran dilakukan lewat chat dengan admin.",
+          ],
+          [
+            "4",
+            "Barang dikirim",
+            "Setelah pembayaran beres, pesananmu kami kirim.",
+          ],
+        ];
+        return h(
+          "section",
+          { className: "cara", id: "cara", "aria-label": "Cara order" },
+          h("h2", null, "Cara order"),
+          h(
+            "div",
+            { className: "usp" },
+            data.map((d) =>
+              h(
+                "div",
+                { key: d[0] },
+                h("span", { className: "ic", "aria-hidden": "true" }, d[0]),
+                h("div", null, h("h3", null, d[1]), h("p", null, d[2])),
+              ),
+            ),
+          ),
+          h(
+            "p",
+            { className: "note" },
+            "Barang yang sudah laku akan kami tandai Terjual di website.",
+          ),
+        );
+      }
+
+      function Footer() {
+        return h(
+          "footer",
+          { id: "kontak" },
+          h(
+            "div",
+            { className: "wrap" },
+            h(
+              "div",
+              { className: "foot" },
+              h(
+                "div",
+                null,
+                h(Logo),
+                h("p", null, "One piece. One owner. Grab it before it's gone."),
+              ),
+              h(
+                "div",
+                null,
+                h("h2", null, "Belanja"),
+                h(
+                  "ul",
+                  null,
+                  h("li", null, h("a", { href: "#koleksi" }, "Koleksi")),
+                  h("li", null, h("a", { href: "#cara" }, "Cara order")),
+                ),
+              ),
+              h(
+                "div",
+                null,
+                h("h2", null, "Hubungi kami"),
+                h(
+                  "ul",
+                  null,
+                  h(
+                    "li",
+                    null,
+                    h(
+                      "a",
+                      { href: linkWAUmum(), target: "_blank", rel: "noopener" },
+                      "WhatsApp",
+                    ),
+                  ),
+                  h("li", null, "Tanya stok dan harga, kami balas lewat chat"),
+                ),
+              ),
+            ),
+            h(
+              "p",
+              { className: "copy" },
+              `© ${new Date().getFullYear()} ${NAMA_TOKO}.`,
+            ),
+          ),
+        );
+      }
+
+      function Skeleton() {
+        return h(
+          "div",
+          { className: "skel", "aria-hidden": "true" },
+          h("div", { className: "ph shim" }),
+          h("div", { className: "ln shim", style: { width: "80%" } }),
+          h("div", { className: "ln shim", style: { width: "50%" } }),
+        );
+      }
+
+      function Kartu({ p }) {
+        const badge = p.terjual
+          ? h("span", { className: "badge sold-b" }, "Terjual")
+          : p.stok <= 3
+            ? h("span", { className: "badge" }, "Tinggal " + p.stok)
+            : null;
+        return h(
+          "li",
+          null,
+          h(
+            "article",
+            { className: "card" + (p.terjual ? " sold" : "") },
+            h(
+              "div",
+              { className: "photo" },
+              h("img", {
+                src: p.foto,
+                alt: p.nama,
+                loading: "lazy",
+                width: 400,
+                height: 500,
+              }),
+              badge,
+              h(
+                "div",
+                { className: "hang" },
+                h("b", null, rupiah(p.preloved)),
+                h("s", null, rupiah(p.baru)),
+              ),
+            ),
+            h(
+              "div",
+              { className: "info" },
+              h("h3", null, p.nama),
+              h(
+                "a",
+                {
+                  className: "btn" + (p.terjual ? " ghost" : ""),
+                  href: linkWA(p),
+                  target: "_blank",
+                  rel: "noopener",
+                },
+                p.terjual ? "Minta dicarikan yang mirip" : "Pesan via WhatsApp",
+              ),
+            ),
+          ),
+        );
+      }
+
+      function App() {
+        const [semua, setSemua] = useState([]);
+        const [status, setStatus] = useState("memuat");
+        const [q, setQ] = useState("");
+        const [kat, setKat] = useState("all");
+        const [budget, setBudget] = useState("all");
+        const [sembunyi, setSembunyi] = useState(false);
+
+        function muat() {
+          setStatus("memuat");
+          fetch(
+            "https://dummyjson.com/products?limit=0&select=title,price,thumbnail,category,stock,availabilityStatus",
+          )
+            .then((r) => {
+              if (!r.ok) throw new Error("HTTP " + r.status);
+              return r.json();
+            })
+            .then((d) => {
+              const slugs = KATEGORI.map((k) => k.slug);
+              setSemua(
+                d.products
+                  .filter((p) => slugs.includes(p.category))
+                  .map(olahProduk),
+              );
+              setStatus("siap");
+            })
+            .catch(() => setStatus("gagal"));
+        }
+        useEffect(muat, []);
+
+        const kata = q.trim().toLowerCase();
+        const cekBudget = BUDGET.find((b) => b.id === budget).ok;
+        const hasil = semua.filter(
+          (p) =>
+            (!kata || p.nama.toLowerCase().includes(kata)) &&
+            (kat === "all" || p.kategori === kat) &&
+            cekBudget(p.preloved) &&
+            (!sembunyi || !p.terjual),
+        );
+
+        function reset() {
+          setQ("");
+          setKat("all");
+          setBudget("all");
+          setSembunyi(false);
+        }
+
+        const chip = (aktif, label, n, onClick, key) =>
+          h(
+            "button",
+            {
+              key,
+              type: "button",
+              className: "chip",
+              "aria-pressed": aktif,
+              onClick,
+            },
+            h("span", null, label),
+            n !== undefined ? h("span", { className: "n" }, n) : null,
+          );
+
+        const filters = h(
+          "aside",
+          { className: "filters", "aria-label": "Filter produk" },
+          h(
+            "div",
+            { className: "fgroup" },
+            h("h3", null, "Kategori"),
+            h(
+              "div",
+              { className: "chips" },
+              chip(
+                kat === "all",
+                "Semua",
+                semua.length,
+                () => setKat("all"),
+                "all",
+              ),
+              KATEGORI.map((k) =>
+                chip(
+                  kat === k.slug,
+                  k.label,
+                  semua.filter((p) => p.kategori === k.slug).length,
+                  () => setKat(k.slug),
+                  k.slug,
+                ),
+              ),
+            ),
+          ),
+          h(
+            "div",
+            { className: "fgroup" },
+            h("h3", null, "Budget"),
+            h(
+              "div",
+              { className: "chips" },
+              BUDGET.map((b) =>
+                chip(
+                  budget === b.id,
+                  b.label,
+                  undefined,
+                  () => setBudget(b.id),
+                  b.id,
+                ),
+              ),
+            ),
+          ),
+          h(
+            "div",
+            { className: "fgroup" },
+            h(
+              "label",
+              { className: "check" },
+              h("input", {
+                type: "checkbox",
+                checked: sembunyi,
+                onChange: (e) => setSembunyi(e.target.checked),
+              }),
+              "Sembunyikan yang sudah terjual",
+            ),
+          ),
+        );
+
+        let isi;
+        if (status === "memuat") {
+          isi = h(
+            "ul",
+            { className: "grid", "aria-busy": "true" },
+            Array.from({ length: 8 }, (_, i) =>
+              h("li", { key: i }, h(Skeleton)),
+            ),
+          );
+        } else if (status === "gagal") {
+          isi = h(
+            "div",
+            { className: "state", role: "alert" },
+            h("h2", null, "Katalog belum bisa dimuat"),
+            h("p", null, "Periksa koneksi internetmu, lalu coba lagi."),
+            h(
+              "button",
+              { type: "button", className: "btn", onClick: muat },
+              "Coba lagi",
+            ),
+          );
+        } else if (hasil.length === 0) {
+          isi = h(
+            "div",
+            { className: "state" },
+            h(
+              "h2",
+              null,
+              kata
+                ? `Tidak ada hasil untuk "${q.trim()}"`
+                : "Tidak ada produk yang cocok",
+            ),
+            h("p", null, "Coba kata lain atau longgarkan filter."),
+            h(
+              "button",
+              { type: "button", className: "btn", onClick: reset },
+              "Lihat semua produk",
+            ),
+          );
+        } else {
+          isi = h(
+            "ul",
+            { className: "grid" },
+            hasil.map((p) => h(Kartu, { key: p.id, p })),
+          );
+        }
+
+        return h(
+          React.Fragment,
+          null,
+          h(
+            "div",
+            { className: "announce" },
+            "Stok cuma satu per item. Buruan order sebelum kehabisan!",
+          ),
+          h(Header),
+          h(
+            "div",
+            { className: "wrap" },
+            h(Banner, { semua, siap: status === "siap" }),
+            h(Keunggulan),
+            h(
+              "div",
+              { className: "head-row", id: "koleksi" },
+              h("h2", null, "Koleksi"),
+              status === "siap"
+                ? h(
+                    "p",
+                    { className: "count", "aria-live": "polite" },
+                    hasil.length + " item",
+                  )
+                : null,
+            ),
+            h(
+              "div",
+              { className: "toolbar" },
+              h("label", { htmlFor: "cari" }, "Cari barang"),
+              h("input", {
+                id: "cari",
+                type: "search",
+                placeholder: "Cari barang, contoh: blouse, tote, heels",
+                value: q,
+                onChange: (e) => setQ(e.target.value),
+              }),
+            ),
+            h(
+              "main",
+              { className: "layout" },
+              filters,
+              h("section", { "aria-label": "Daftar produk" }, isi),
+            ),
+          ),
+          h(Footer),
+        );
+      }
+
+      ReactDOM.createRoot(document.getElementById("root")).render(h(App));
+    </script>
+  </body>
+</html>
